@@ -5,3 +5,5 @@ Use the cheat PreserveParent off/on to toggle it.
 For [Spore ModAPI](https://github.com/Spore-Community/Spore-ModAPI).
 
 ![Creature without and with PreserveParent](PreserveParent-Epic-Win.jpg)
+
+Feel free to use this mod's code without permission to me.
